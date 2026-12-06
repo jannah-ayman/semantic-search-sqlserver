@@ -1,0 +1,4 @@
+pyodbc
+sentence-transformers
+streamlit
+pandas

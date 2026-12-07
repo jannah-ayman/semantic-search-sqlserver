@@ -60,7 +60,7 @@ The loading step only runs once. During the demo, only the query gets embedded, 
 
 - The model only understands English.
 - The model reads about the first 256 tokens of each text, so very long summaries are cut off.
-- Keyword search here is a basic `LIKE` that counts matching words. SQL Server's Full-Text Search would do better.
+- Keyword search here is a basic `LIKE` that counts matching words. 
 - If you change the model or the data, run `load_data.py` again and re-check the queries.
 
 ## Troubleshooting

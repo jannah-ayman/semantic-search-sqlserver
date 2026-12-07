@@ -17,8 +17,8 @@ CONN_STR = (
 )
 
 # One model, used by both load_data.py and search.py
-# model = SentenceTransformer("multi-qa-MiniLM-L6-cos-v1")
-model = SentenceTransformer("all-MiniLM-L6-v2")
+model = SentenceTransformer("multi-qa-MiniLM-L6-cos-v1")
+# model = SentenceTransformer("all-MiniLM-L6-v2")
 
 
 def get_connection():

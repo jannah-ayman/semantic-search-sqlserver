@@ -1,6 +1,6 @@
 # Semantic Search with SQL Server 2025
 
-A small demo for our database course on vector databases. It searches a movie dataset in two ways, side by side:
+A small demo on vector databases. It searches a movie dataset in two ways, side by side:
 
 - **Keyword search** with `LIKE`, which only matches the exact words you type.
 - **Vector search** with `VECTOR_DISTANCE`, which matches by meaning.

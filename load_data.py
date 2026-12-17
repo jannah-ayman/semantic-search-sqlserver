@@ -2,8 +2,7 @@ import json
 import pandas as pd
 from common import get_connection, model
 
-CSV_FILE = "movies.csv"          # change to your file name
-EMBED_COLUMN = "Summary"   # later, try "Summary" and compare the results
+CSV_FILE = "../movies.csv"        
 
 df = pd.read_csv(CSV_FILE)
 df = df.dropna(subset=["Title", "Summary"])

@@ -6,7 +6,7 @@ TESTS = [
     ("a criminal who plants an idea in someone's head while they sleep", "Inception"),
     ("explorers leave a dying Earth to look for a new home among the stars", "Interstellar"),
     ("a boy defies his family's rule against music and enters a spirit world", "Coco"),
-        ("a timid father crosses the sea to rescue his kidnapped child", "Finding Nemo"),
+    ("a timid father crosses the sea to rescue his kidnapped child", "Finding Nemo"),
 ]
 
 
